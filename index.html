@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshWave premium car wash and detailing.">
+  <title>FreshWave | Premium Car Wash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true"><div class="loader-drop">💧</div></div>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="FreshWave home">
+        <span class="logo-mark">FW</span><span>Fresh<span>Wave</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme">☾</button>
+        <a class="nav-book" href="booking.html">Book now <span>↗</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><i></i> Premium care for every ride</span>
+          <h1>Showroom shine.<br><em>Every single time.</em></h1>
+          <p>Expert hand washing and detailing that treats your car with the care it deserves.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="booking.html">Book a wash <span>→</span></a>
+            <a class="text-link" href="services.html"><span class="play">▶</span> Explore services</a>
+          </div>
+          <div class="trust-row">
+            <div class="avatars"><span>JR</span><span>AK</span><span>MS</span></div>
+            <div><div class="stars">★★★★★</div><small>Trusted by 2,000+ drivers</small></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="shine-ring ring-one"></div><div class="shine-ring ring-two"></div>
+          <div class="car-stage">
+            <div class="bubble bubble-a"></div><div class="bubble bubble-b"></div><div class="bubble bubble-c"></div>
+            <span class="spark spark-a">✦</span><span class="spark spark-b">✦</span>
+            <div class="car-illustration" aria-label="Clean car illustration">
+              <div class="car-top"></div><div class="car-body"><span class="headlight"></span><span class="door-line"></span></div>
+              <div class="wheel wheel-left"></div><div class="wheel wheel-right"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container stats reveal">
+        <div><strong data-count="12">12+</strong><span>Expert detailers</span></div>
+        <div><strong data-count="8">8+</strong><span>Years of experience</span></div>
+        <div><strong data-count="98">98%</strong><span>Happy customers</span></div>
+        <div><strong data-count="20">20+</strong><span>Wash stations</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">Why FreshWave</span><h2>Clean cars. <em>Clear minds.</em></h2></div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><span class="feature-icon">✦</span><h3>Expert finish</h3><p>Meticulous hand care and premium products for an unmistakable shine.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon">◷</span><h3>Fast & easy</h3><p>Smart booking and efficient service get you back on the road sooner.</p></article>
+          <article class="feature-card reveal"><span class="feature-icon">♻</span><h3>Eco conscious</h3><p>Water-saving systems and responsible products protect your car and planet.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section popular-section">
+      <div class="container split-heading reveal">
+        <div><span class="eyebrow">Our packages</span><h2>Pick your perfect shine</h2></div>
+        <a class="text-link" href="services.html">View all services <span>→</span></a>
+      </div>
+      <div class="container mini-packages">
+        <article class="price-card reveal"><div class="price-top"><span>Essential</span><strong>₹499</strong></div><p>Exterior hand wash + tire clean</p><a class="btn btn-soft" href="booking.html?package=Basic%20Wash">Choose wash</a></article>
+        <article class="price-card featured reveal"><span class="popular">Most popular</span><div class="price-top"><span>Signature</span><strong>₹899</strong></div><p>Interior vacuum + wax finish</p><a class="btn btn-primary" href="booking.html?package=Deluxe%20Wash">Choose wash</a></article>
+        <article class="price-card reveal"><div class="price-top"><span>Ultimate</span><strong>₹1,499</strong></div><p>Deep clean + dashboard care</p><a class="btn btn-soft" href="booking.html?package=Premium%20Detail">Choose wash</a></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid"><a class="logo" href="index.html"><span class="logo-mark">FW</span><span>Fresh<span>Wave</span></span></a><p>Premium car care, made simple.</p><div><a href="services.html">Services</a><a href="booking.html">Booking</a><a href="contact.html">Contact</a></div></div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
